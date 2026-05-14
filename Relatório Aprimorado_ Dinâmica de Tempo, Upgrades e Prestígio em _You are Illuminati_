@@ -1,0 +1,104 @@
+# Relatório Aprimorado: Dinâmica de Tempo, Upgrades e Prestígio em "You are Illuminati"
+
+Este relatório expande a análise anterior, focando especificamente na mecânica de redução de tempo por ciclo, na estrutura de upgrades (com seus custos e efeitos), e na estratégia ideal para o uso do sistema de prestígio (Brainwashing), incluindo o momento de sua primeira utilização e seus efeitos cumulativos.
+
+## 1. Dedução de Tempo por Ciclo
+
+A redução do tempo de ciclo é o motor que transforma um jogo de cliques em uma máquina de lucros passivos. Em "You are Illuminati", essa dedução ocorre de duas formas principais: marcos de quantidade e upgrades de estrelas.
+
+### 1.1. Redução de Tempo por Marcos de Quantidade
+
+Ao atingir quantidades específicas de um produtor, o jogo concede bônus de velocidade (Speed x2), o que significa que o tempo de ciclo é reduzido pela metade. Esses marcos são cruciais para acelerar a produção.
+
+*   **Marcos de Ocorrência**: Os bônus de velocidade são ativados ao atingir 25, 50, 100, 200, 300, 400, 500 unidades e, subsequentemente, a cada 100 unidades adicionais (600, 700, 800, 900, 1000, etc.).
+*   **Efeito**: Cada marco dobra a velocidade de produção, efetivamente dividindo o tempo de ciclo atual por 2.
+
+**Exemplos de Dedução de Tempo por Marcos de Quantidade**:
+
+| Quantidade de Produtores | Multiplicador de Velocidade | Tempo de Ciclo (Produtor Base 0.6s) | Tempo de Ciclo (Produtor Base 30720s) |
+| :----------------------- | :-------------------------- | :---------------------------------- | :------------------------------------ |
+| Base (1)                 | x1                          | 0.600s                              | 30720.00s                             |
+| 25                       | x2                          | 0.300s                              | 15360.00s                             |
+| 50                       | x4                          | 0.150s                              | 7680.00s                              |
+| 100                      | x8                          | 0.000s (Instantâneo)                | 3840.00s                              |
+| 200                      | x16                         | 0.000s (Instantâneo)                | 1920.00s                              |
+| 500                      | x64                         | 0.000s (Instantâneo)                | 480.00s                               |
+| 1000                     | x256                        | 0.000s (Instantâneo)                | 7.50s                                 |
+
+*Nota: O tempo de ciclo atinge 0.000s (produção instantânea) quando o multiplicador de velocidade é suficiente para reduzir o tempo base a um valor mínimo, geralmente 0.1s ou menos.* [1]
+
+### 1.2. Sistema de Estrelas (Star Rating)
+
+Além dos marcos de quantidade, cada upgrade individual comprado para um produtor contribui para sua classificação por estrelas, que também afeta a velocidade e o lucro:
+
+*   **Estrelas Bronze (1-5)**: Foco inicial em aumentar o lucro base e, em menor grau, a velocidade.
+*   **Estrelas Prata (1-5)**: Reduções mais significativas no tempo de ciclo e aumentos de lucro.
+*   **Estrelas Ouro (1-5)**: Levam o produtor ao estado de lucro instantâneo (0s de cooldown) e maximizam os ganhos. Ao atingir 5 estrelas de uma cor, o produtor "reseta" para 1 estrela da próxima cor (ex: 5 bronze para 1 prata), indicando um novo patamar de eficiência e ganhos. [1]
+
+## 2. Upgrades e seus Efeitos
+
+Os upgrades são divididos em categorias que afetam a economia de formas distintas.
+
+### 2.1. Upgrades de "Pessoas" (Moeda Comum)
+
+Comprados no menu de upgrades, esses itens aplicam multiplicadores fixos e são essenciais para a progressão inicial e intermediária.
+
+| Upgrade Típico (Exemplo) | Custo (Pessoas) | Efeito Principal                                                                |
+| :------------------------ | :-------------- | :------------------------------------------------------------------------------ |
+| Corporate corruption      | 25.000          | Multiplica o lucro de "Control Companies" por x3.                               |
+| Assertiveness training    | 50.000          | Multiplica o lucro de "Fake News" por x3.                                       |
+| Are we having fun yet?    | 50.0 Qi         | Multiplica o lucro de **TODOS** os produtores do estágio "Deep Web" por x3.      |
+| Gerentes                  | Variável        | Automatiza a produção do produtor correspondente e permite ganhos offline.      |
+
+### 2.2. Upgrades de Lackeys (Prestígio)
+
+Esses upgrades são adquiridos com Lackeys e são permanentes entre os resets de Brainwashing, oferecendo os bônus mais poderosos do jogo.
+
+| Upgrade de Lackey (Exemplo) | Custo (Lackeys) | Efeito Principal                                                                |
+| :-------------------------- | :-------------- | :------------------------------------------------------------------------------ |
+| Industrial spy              | 12.700          | Multiplica o lucro de "Control Companies" por x3 (efeito permanente).           |
+| Immortality serum           | 634.000         | Aumenta o bônus de lucro por Lackey em +1% (ex: de 3% para 4%).                 |
+| Professional liars          | 1.0 Sx          | Dobra a velocidade de **TODOS** os produtores globalmente (efeito permanente). |
+
+*Nota: Se o Brainwashing for feito com a opção gratuita ("Hypnotizing bomb"), os upgrades de Lackeys precisam ser recomprados, embora os Lackeys em si sejam mantidos.* [2]
+
+## 3. Estratégia de Prestígio (Brainwashing)
+
+O prestígio não deve ser feito de forma aleatória. Existe um "ponto ideal" para maximizar o crescimento e evitar estagnação.
+
+### 3.1. Quando realizar o primeiro Brainwashing?
+
+O primeiro Brainwashing é um marco crucial. Ele deve ser realizado quando a progressão se torna visivelmente lenta, e os custos dos próximos produtores ou upgrades globais parecem inalcançáveis, indicando que o bônus de prestígio é necessário para um novo salto.
+
+*   **Momento Ideal**: Geralmente, o primeiro Brainwashing é recomendado após:
+    *   Desbloquear e automatizar (comprar gerentes para) os primeiros 5 a 7 produtores (ex: até "Conspiracy Theories" ou "Pop Artists").
+    *   Ter comprado a maioria dos upgrades de "Pessoas" disponíveis para esses produtores.
+    *   Atingir um ponto onde a aquisição do próximo produtor ou upgrade significativo levaria um tempo excessivo.
+*   **Métrica de Lackeys para o Primeiro Reset**: Uma boa meta para o primeiro Brainwashing é acumular "Pessoas" suficientes para gerar entre **50 a 100 Lackeys**. Isso garantirá um bônus de lucro inicial de 150% a 300% (considerando 3% por Lackey), o que é substancial o suficiente para sentir um impacto significativo na próxima rodada de jogo. [3]
+
+### 3.2. Efeitos Cumulativos do Prestígio
+
+O sistema de prestígio cria um ciclo de feedback positivo que acelera a progressão a cada reset:
+1.  **Mais Lackeys** (do Brainwashing) -> **Mais Bônus de Lucro** (devido ao % por Lackey) -> **Compras de Produtores e Upgrades mais Rápidas**.
+2.  **Compras mais Rápidas** -> **Mais Marcos de Quantidade Atingidos** -> **Redução Acelerada do Tempo de Ciclo**.
+3.  **Ciclos mais Curtos** -> **Mais Pessoas Geradas por Unidade de Tempo** -> **Acúmulo Mais Rápido de "Pessoas" para o Próximo Brainwashing**.
+
+Este ciclo permite que cada nova "ascensão" seja significativamente mais rápida e lucrativa que a anterior, mantendo o engajamento do jogador através de um senso constante de progresso e poder crescente.
+
+## 4. Tabela de Itens e Efeitos de Upgrades (Exemplo Deep Web)
+
+| Item de Upgrade | Custo Aproximado | Efeito |
+| :--- | :--- | :--- |
+| Corporate corruption | 25.000 | Companies x3 |
+| Assertiveness training | 50.000 | Media x3 |
+| Are we having fun yet? | 50.0 Qi | **Todos os Produtores x3** |
+| Industrial spy (Lackey) | 12.700 Lackeys | Companies x3 (Permanente) |
+| Immortality serum (Lackey)| 634.000 Lackeys| **Bônus por Lackey +1%** |
+
+Este sistema garante que o jogador sempre tenha um objetivo de curto prazo (próximo marco ou upgrade) e um objetivo de longo prazo (próximo Brainwashing para um salto massivo de poder).
+
+## Referências
+
+[1] We Are Illuminati Wiki. (s.d.). *Producers*. Disponível em: [https://we-are-illuminati.fandom.com/wiki/Producers](https://we-are-illuminati.fandom.com/wiki/Producers)
+[2] We Are Illuminati Wiki. (s.d.). *Lackeys*. Disponível em: [https://we-are-illuminati.fandom.com/wiki/Lackeys](https://we-are-illuminati.fandom.com/wiki/Lackeys)
+[3] We Are Illuminati Wiki. (s.d.). *Tips and tricks*. Disponível em: [https://we-are-illuminati.fandom.com/wiki/Tips_and_tricks](https://we-are-illuminati.fandom.com/wiki/Tips_and_tricks)
