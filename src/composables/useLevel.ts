@@ -1,4 +1,4 @@
-import { computed, type Ref } from 'vue'
+import { computed } from 'vue'
 import { LEVELS, LEVEL_TECH_THRESHOLD } from '@/data/levels'
 
 export interface LevelInfo {

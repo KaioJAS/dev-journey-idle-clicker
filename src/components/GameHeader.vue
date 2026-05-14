@@ -3,13 +3,11 @@ import { computed } from 'vue'
 import { useGameStore } from '@/stores/game'
 import { useTechsStore } from '@/stores/techs'
 import { usePrestigeStore } from '@/stores/prestige'
-import { useUpgradesStore } from '@/stores/upgrades'
 import { fmt } from '@/utils/format'
 
 const game     = useGameStore()
 const techs    = useTechsStore()
 const prestige = usePrestigeStore()
-const upgrades = useUpgradesStore()
 
 const autoText = computed(() => {
   if (techs.totalCount <= 0) return '// comece clicando!'
